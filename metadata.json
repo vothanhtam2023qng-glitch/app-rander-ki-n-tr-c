@@ -1,0 +1,5 @@
+{
+  "name": "Võ Thành Tam",
+  "description": "An AI-powered architectural rendering and visualization tool featuring exterior/interior generation, image editing with Gemini 2.5 Flash, and video animation with Veo.",
+  "requestFramePermissions": []
+}
